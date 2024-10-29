@@ -13,7 +13,7 @@ Notably, by using only a few dozen training samples, our best SLM achieves LLM-c
 
 
 <p align="center">
-  <img src="images/ace_attorney.png" width="500">
+  <img src=ace_attorney.pdf" width="500">
 </p>
 
 ## 🚧 Code Availability
